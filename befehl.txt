@@ -1,0 +1,1 @@
+curl --output /tmp/file-tcp.bin --write-out 'time_total=%{time_total} s\ntime_pretransfer=%{time_pretransfer} s\n' telnet://141.64.89.169:9090
